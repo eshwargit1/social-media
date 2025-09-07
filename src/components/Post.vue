@@ -5,7 +5,7 @@
       <span>{{ post.user.name }}</span>
     </div>
     <p class="post-content">{{ post.content }}</p>
-    <img :src="post.image" :alt="Post image" class="post-image" v-if="post.image">
+    <img :src="post.image" alt="Post image" class="post-image" v-if="post.image">
     <div class="post-actions">
       <button @click="likePost">Like</button>
       <button @click="showComments">Comment</button>
